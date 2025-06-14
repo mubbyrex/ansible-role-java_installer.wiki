@@ -1,0 +1,1 @@
+A comprehensive and flexible Ansible role for installing Java across multiple distributions and platforms. Supports both automated downloads and manual installations for Oracle JDK versions that require authentication.
